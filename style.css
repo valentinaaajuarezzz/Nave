@@ -1,0 +1,381 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+:root {
+    --color-texto-principal: #24232B;
+    --color-texto-secundario: #62616D;
+    --color-primario: #6428E8;
+    --color-secundario: #F0E7FF;
+    --color-fondo: #FCFBFF;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto-principal);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.contenido-seccion {
+    width: 100%;
+    max-width: 1022px;
+    margin: 0 auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.boton {
+    min-height: 36px;
+    padding: 0 22px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 800;
+    border: 2px solid var(--color-primario);
+}
+
+.boton--oscuro {
+    color: white;
+    background-color: var(--color-primario);
+}
+
+.header {
+    background-color: white;
+    border-bottom: 1px solid #E8E5F0;
+}
+
+.header__contenedor {
+    min-height: 72px;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.header__menu {
+    width: 38px;
+    height: 38px;
+    border: none;
+    background-color: transparent;
+    color: #25242B;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 24px;
+}
+
+.header__logo-desktop {
+    display: none;
+}
+
+.header__logo-mobile {
+    width: 54px;
+}
+
+
+.header__nav,
+.header__acciones{
+    display: flex;
+}
+
+.vuelo-negocio {
+    padding: 64px 0 8px;
+    background-color: var(--color-fondo);
+}
+
+.vuelo-negocio h1 {
+    max-width: 780px;
+    margin: 0 auto 42px;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: 800;
+    text-align: center;
+}
+
+.vuelo-negocio__tarjetas {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.vuelo-negocio__tarjeta {
+    padding: 28px 26px;
+    background-color: white;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.vuelo-negocio__icono {
+    width: 62px;
+    height: 62px;
+    border-radius: 8px;
+    background-color: var(--color-secundario);
+    color: var(--color-primario);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.vuelo-negocio__tarjeta h2 {
+    font-size: 20px;
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.vuelo-negocio__tarjeta p {
+    color: var(--color-texto-secundario);
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.medios-cobro {
+    padding: 38px 0 72px;
+    background-color: var(--color-fondo);
+}
+
+.medios-cobro h2 {
+    margin-bottom: 38px;
+    font-size: 30px;
+    line-height: 1.15;
+    font-weight: 800;
+    text-align: center;
+}
+
+.medios-cobro__tarjetas {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.medios-cobro__tarjeta {
+    padding: 30px 22px;
+    border-radius: 16px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.medios-cobro__texto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.medios-cobro__texto h3 {
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.medios-cobro__texto p {
+    color: var(--color-texto-principal);
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.medios-cobro__texto a {
+    color: var(--color-primario);
+    font-size: 14px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.medios-cobro__imagen {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background-color: var(--color-secundario);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+}
+
+.medios-cobro__imagen img {
+    width: 230px;
+    max-width: none;
+}
+
+.footer {
+    padding: 40px 0;
+    background-color: white;
+    border-top: 1px solid #E8E5F0;
+}
+
+.footer__contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.footer__marca img {
+    width: 58px;
+    margin-bottom: 16px;
+}
+
+.footer__marca p,
+.footer__columna a {
+    color: var(--color-texto-secundario);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.footer__columna {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer__columna h3 {
+    margin-bottom: 4px;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+@media screen and (min-width: 768px) {
+    .header__contenedor {
+        max-width: 1022px;
+        margin: 0 auto;
+        justify-content: space-between;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .header__menu {
+        display: none;
+    }
+
+    .header__logo-mobile {
+        display: none;
+    }
+
+    .header__logo-desktop {
+        display: block;
+        width: 94px;
+    }
+
+    .header__nav {
+        display: flex;
+        align-items: center;
+        gap: 34px;
+        font-size: 14px;
+        font-weight: 800;
+    }
+
+    .header__acciones {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .header__ingresar {
+        color: var(--color-primario);
+        background-color: white;
+    }
+
+    .vuelo-negocio {
+        padding-top: 78px;
+    }
+
+    .vuelo-negocio h1 {
+        font-size: 34px;
+    }
+
+    .vuelo-negocio__tarjetas {
+        flex-direction: row;
+        gap: 18px;
+    }
+
+    .vuelo-negocio__tarjeta {
+        flex: 1;
+        padding: 28px 24px;
+    }
+
+    .medios-cobro h2 {
+        font-size: 34px;
+    }
+
+    .medios-cobro__tarjeta {
+        min-height: 248px;
+        padding: 42px 34px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .medios-cobro__tarjeta--invertida {
+        flex-direction: row-reverse;
+    }
+
+    .medios-cobro__texto {
+        width: 47%;
+    }
+
+    .medios-cobro__imagen {
+        width: 245px;
+        height: 245px;
+    }
+
+    .medios-cobro__imagen img {
+        width: 260px;
+    }
+
+    .footer__contenedor {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .footer__marca {
+        max-width: 260px;
+    }
+}
+
+@media screen and (min-width: 990px) {
+    .vuelo-negocio h1,
+    .medios-cobro h2 {
+        font-size: 40px;
+    }
+
+    .vuelo-negocio__tarjeta h2 {
+        font-size: 22px;
+    }
+
+    .medios-cobro__tarjeta {
+        padding-left: 48px;
+        padding-right: 48px;
+    }
+}
+
+@media screen and (min-width: 1400px) {
+    .contenido-seccion,
+    .header__contenedor {
+        max-width: 1100px;
+    }
+}
